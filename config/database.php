@@ -8,6 +8,8 @@ class database {
     public function connect() {
         try {
 
+        
+
             $pdo = new PDO(
                 "mysql:host=$this->host;dbname=$this->dbname",
                 $this->username,
