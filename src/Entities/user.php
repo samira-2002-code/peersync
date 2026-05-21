@@ -1,31 +1,32 @@
 <?php
 
-class User{
+class User {
+
     private $id;
     private $nom;
     private $email;
     private $role;
 
-    public function __construct($id,$nom,$email,$role){
-        $this->id=$id;
-        $this->nom=$nom;
-        $this->email=$email;
-        $this->role=$role;
+    public function __construct($id, $nom, $email, $role) {
+        $this->id = $id;
+        $this->nom = $nom;
+        $this->email = $email;
+        $this->role = $role;
     }
-    public function getId(){
-        return  $this->id;
+
+    public function getId() {
+        return $this->id;
     }
-    public function getNom(){
+
+    public function getNom() {
         return $this->nom;
     }
-    public function getEmail(){
+
+    public function getEmail() {
         return $this->email;
     }
-    public function getRole(){
+
+    public function getRole() {
         return $this->role;
     }
-    
-    
 }
-
-?>

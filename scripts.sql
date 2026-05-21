@@ -9,6 +9,8 @@ CREATE TABLE users (
     password VARCHAR(255) NOT NULL,
     role ENUM('student', 'tutor') NOT NULL
 ) ENGINE=InnoDB;
+INSERT INTO users (nom,email,password,role)
+VALUES ('Test','test@test.com','$2y$10$123456','student');
 
 CREATE TABLE skills (
     id INT AUTO_INCREMENT PRIMARY KEY,
