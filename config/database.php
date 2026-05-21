@@ -1,5 +1,5 @@
 <?php
-class database {
+class Database {
     private $host = "localhost";
     private $dbname = "peersunc";
     private $username = "root";
@@ -26,3 +26,4 @@ class database {
         }
     }
 }
+
